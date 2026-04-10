@@ -1,0 +1,11 @@
+create database restaurantdb;
+
+use restaurantdb;
+
+create table menu(
+id int primary key auto_increment,
+item_name varchar(50),
+price int,
+category varchar(50)
+);
+
